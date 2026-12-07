@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.7.5 (12/6/26)
+* Changed: Internal files are no longer included in the update zip.
+* Changed: Requires PHP 8.1 or newer.
+* Changed: Updated the plugin updater to version 6.0.
+
 ## 2.7.4 (6/12/26)
 * Added: `mai_testimonials_render_schema` filter to disable all testimonial schema output.
 * Changed: Updated the updater.

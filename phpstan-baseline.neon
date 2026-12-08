@@ -1,0 +1,181 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Function acf_add_local_field_group not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: classes/class-block.php
+
+		-
+			message: '#^Function get_field not found\.$#'
+			identifier: function.notFound
+			count: 29
+			path: classes/class-block.php
+
+		-
+			message: '#^Function mai_add_classes not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: classes/class-block.php
+
+		-
+			message: '#^Method Mai_Testimonials_Block\:\:register_fields\(\) should return array but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: classes/class-block.php
+
+		-
+			message: '#^Method Mai_Testimonials_Content_Types\:\:save_meta_box\(\) should return int but return statement is missing\.$#'
+			identifier: return.missing
+			count: 2
+			path: classes/class-content-types.php
+
+		-
+			message: '#^Method Mai_Testimonials_Grid_Block\:\:is_testimonial\(\) should return array but empty return statement found\.$#'
+			identifier: return.empty
+			count: 1
+			path: classes/class-grid-block.php
+
+		-
+			message: '#^Method Mai_Testimonials_Grid_Block\:\:is_testimonial\(\) should return array but returns bool\.$#'
+			identifier: return.type
+			count: 1
+			path: classes/class-grid-block.php
+
+		-
+			message: '#^Method Mai_Testimonials_Grid_Block\:\:is_testimonial\(\) should return array but returns false\.$#'
+			identifier: return.type
+			count: 2
+			path: classes/class-grid-block.php
+
+		-
+			message: '#^PHPDoc tag @param references unknown parameter\: \$link$#'
+			identifier: parameter.notFound
+			count: 1
+			path: classes/class-grid-block.php
+
+		-
+			message: '#^Function esc_html invoked with 3 parameters, 1 required\.$#'
+			identifier: arguments.count
+			count: 1
+			path: classes/class-testimonials.php
+
+		-
+			message: '#^Function genesis_markup not found\.$#'
+			identifier: function.notFound
+			count: 9
+			path: classes/class-testimonials.php
+
+		-
+			message: '#^Function mai_add_classes not found\.$#'
+			identifier: function.notFound
+			count: 5
+			path: classes/class-testimonials.php
+
+		-
+			message: '#^Function mai_get_columns_atts not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: classes/class-testimonials.php
+
+		-
+			message: '#^Function mai_get_processed_content not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: classes/class-testimonials.php
+
+		-
+			message: '#^Function mai_get_svg_icon not found\.$#'
+			identifier: function.notFound
+			count: 2
+			path: classes/class-testimonials.php
+
+		-
+			message: '#^Function mai_isset not found\.$#'
+			identifier: function.notFound
+			count: 3
+			path: classes/class-testimonials.php
+
+		-
+			message: '#^Function mai_sanitize_bool not found\.$#'
+			identifier: function.notFound
+			count: 4
+			path: classes/class-testimonials.php
+
+		-
+			message: '#^Method Mai_Testimonials\:\:get\(\) should return string but empty return statement found\.$#'
+			identifier: return.empty
+			count: 2
+			path: classes/class-testimonials.php
+
+		-
+			message: '#^PHPDoc tag @param has invalid value \(WP_Post The post object\.\)\: Unexpected token "The", expected variable at offset 81 on line 6$#'
+			identifier: phpDoc.parseError
+			count: 1
+			path: classes/class-testimonials.php
+
+		-
+			message: '#^PHPDoc tag @param has invalid value \(array\)\: Unexpected token "\\n\\t \*", expected variable at offset 71 on line 6$#'
+			identifier: phpDoc.parseError
+			count: 1
+			path: classes/class-testimonials.php
+
+		-
+			message: '#^Strict comparison using \=\=\= between false and 1\|2 will always evaluate to false\.$#'
+			identifier: identical.alwaysFalse
+			count: 1
+			path: includes/ajax.php
+
+		-
+			message: '#^Unreachable statement \- code above always terminates\.$#'
+			identifier: deadCode.unreachable
+			count: 3
+			path: includes/ajax.php
+
+		-
+			message: '#^Class WP_Post referenced with incorrect case\: WP_post\.$#'
+			identifier: class.nameCase
+			count: 1
+			path: includes/functions.php
+
+		-
+			message: '#^Constant MAI_TESTIMONIALS_PLUGIN_DIR not found\.$#'
+			identifier: constant.notFound
+			count: 4
+			path: includes/functions.php
+
+		-
+			message: '#^Constant MAI_TESTIMONIALS_PLUGIN_URL not found\.$#'
+			identifier: constant.notFound
+			count: 4
+			path: includes/functions.php
+
+		-
+			message: '#^Constant MAI_TESTIMONIALS_VERSION not found\.$#'
+			identifier: constant.notFound
+			count: 4
+			path: includes/functions.php
+
+		-
+			message: '#^Parameter \#1 \$more_link_text of function get_the_content expects string\|null, WP_Post given\.$#'
+			identifier: argument.type
+			count: 1
+			path: includes/functions.php
+
+		-
+			message: '#^Constant MAI_TESTIMONIALS_CLASSES_DIR not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: mai-testimonials.php
+
+		-
+			message: '#^Constant MAI_TESTIMONIALS_INCLUDES_DIR not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: mai-testimonials.php
+
+		-
+			message: '#^Static property Mai_Testimonials_Plugin\:\:\$instance \(Mai_Testimonials_Plugin\) in isset\(\) is not nullable\.$#'
+			identifier: isset.property
+			count: 1
+			path: mai-testimonials.php

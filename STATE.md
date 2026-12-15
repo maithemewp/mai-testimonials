@@ -15,9 +15,7 @@ Nothing.
 
 ## Verify
 
-- `zsh ~/Plugins/.agents/audit.sh mai-testimonials` prints only the plugin name.
 - `php tests/schema-test.php` prints "All passed" (10 checks, dependency-free).
-- `zsh ~/Plugins/.agents/stan-baseline.sh mai-testimonials check` reports no errors.
 - `php <deployable-guard v1>/bin/deployable-guard check --root=.` prints OK.
 - Smoke site: sportsdataio.test symlinks this plugin.
 

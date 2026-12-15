@@ -6,6 +6,7 @@
  * Description:     Manage and display testimonials on your website.
  * Version:         2.7.5
  * Requires PHP:    8.1
+ * Tested up to:    7.2
  *
  * Author:          BizBudding
  * Author URI:      https://bizbudding.com

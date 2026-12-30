@@ -4,8 +4,9 @@
  * Plugin Name:     Mai Testimonials
  * Plugin URI:      https://bizbudding.com/products/mai-testimonials/
  * Description:     Manage and display testimonials on your website.
- * Version:         2.7.5
+ * Version:         2.7.6
  * Requires PHP:    8.1
+ * Tested up to:    7.2
  *
  * Author:          BizBudding
  * Author URI:      https://bizbudding.com
@@ -16,6 +17,16 @@ if ( ! defined( 'ABSPATH' ) ) exit;
 
 // Must be at the top of the file.
 use YahnisElsts\PluginUpdateChecker\v6\PucFactory;
+
+if (
+	is_readable( __DIR__ . '/php-guard.php' )
+	&& ! ( require __DIR__ . '/php-guard.php' )(
+		'8.1',
+		'Mai Testimonials'
+	)
+) {
+	return;
+}
 
 /**
  * Main Mai_Testimonials_Plugin Class.
@@ -91,7 +102,7 @@ final class Mai_Testimonials_Plugin {
 	private function setup_constants() {
 		// Plugin version.
 		if ( ! defined( 'MAI_TESTIMONIALS_VERSION' ) ) {
-			define( 'MAI_TESTIMONIALS_VERSION', '2.7.5' );
+			define( 'MAI_TESTIMONIALS_VERSION', '2.7.6' );
 		}
 
 		// Plugin Folder Path.

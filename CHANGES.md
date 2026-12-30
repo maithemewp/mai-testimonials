@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.7.6 (12/30/26)
+* Fixed: On PHP older than 8.1 the plugin now turns itself off with a notice in the Dashboard, instead of taking the whole site down.
+
 ## 2.7.5 (12/6/26)
 * Changed: Internal files are no longer included in the update zip.
 * Changed: Requires PHP 8.1 or newer.
